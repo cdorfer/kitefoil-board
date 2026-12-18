@@ -1,0 +1,19 @@
+Core length       1100.0 mm
+Max width          442.0 mm  at 621 mm from tail
+Tail @ 305 mm      406.3 mm
+Nose @ 305 mm      425.8 mm
+Max thickness       52.0 mm
+Nose rocker         78.0 mm  at the tip (33.1 at 100 mm, 15.0 at 200 mm back)
+Rocker vs pumpboard +20 mm higher, starts 100 mm further back
+Nose thickness      34.7 mm  50 mm from tip, 18.0 at the tip
+Volume             19.39 L
+Height used         93.5 / 100 mm  (z_shift 3.2)
+Fits block       YES
+Airex plate          721 cm²  (through)
+Airex pucks            3     (depth 25 mm from deck)
+Mesh              456278 tris, open edges: 0
+
+Min radius (limit 7 mm):
+  plan outline                         20.0 mm
+  side profile (centre line)            7.0 mm
+  rail sections (worst at x=47, y=141)    6.9 mm

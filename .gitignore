@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+
+# Source photos and PDFs used by trace_reference.py (not for publishing)
+input/
+reference/*.png
+
+# out/ is committed on purpose: the Readme shows its images
